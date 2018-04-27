@@ -1,8 +1,24 @@
+# 2018 - 04 - 27
+
+## Vad har jag gjort idag?
+
+* Idag har jag reviderat och färdigställt min planering i githhub och länkat alla bilder.
+* kommunicerat och fått allting godkänt av min studybuddy
+
+## Vad lärde jag mig idag?
+
+* Hur man länkar bilder i github med länken från misc mappen.
+* hur man på ett annat sätt kan skapa sidor med hjälp av olika sätt att definiera columns och grid i olika element
+
+## Vad ska jag göra nästa gång?
+
+* koda på hemsidan och hämta samtliga bilder som ska användas till css sprite.
+
 # 2018 - 04 - 20
 
 ## Vad har jag gjort idag?
 
-* Idag har jag skissat och slutfört min planering för slutprojektet.
+* Idag har jag skissat och nästan slutfört min planering för slutprojektet.
 * Diskuterat med min studdybuddy om hur man på bäst sätt ska planera och skissa.
 
 ## Vad lärde jag mig idag?
