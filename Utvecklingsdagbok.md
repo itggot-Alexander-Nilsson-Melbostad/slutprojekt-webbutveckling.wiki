@@ -1,3 +1,21 @@
+# 2018 - 05 - 18
+
+## Vad har jag gjort idag?
+
+* Idag har jag reviderat min HTML och CSS för att den ska passa bättre in på hemsidan.
+* Kollat på olika varianter av Photoshop bilder för att se vilken som passar bäst med min sida.
+
+## Vad lärde jag mig idag?
+
+* olika typer av element istället för dem standard vi lärt oss.
+* Att man kan använda ID istället för klasser till element.
+
+## Vad ska jag göra nästa gång?
+
+* Nästa gång ska jag fortsätta koda och revidera layout baserat på utvecklingens gång.
+* dokumentera och commita mitt arbete på GitHub.
+
+
 # 2018 - 04 - 27
 
 ## Vad har jag gjort idag?
